@@ -15,15 +15,19 @@
 
 ## 1. Introduction <a name="introduction"></a>
 
-Provide a brief introduction to your project. Explain its purpose, goals, and any relevant background information.
+lorem ispum
 
 ## 2. Getting Started <a name="getting-started"></a>
 
-This section should help users and contributors get started with your project.
+lorem ispum
 
 ### Installation <a name="installation"></a>
 
-Explain how to install your project or set up the development environment. Include any dependencies and prerequisites.
+lorem ispum
 
 ```bash
-# Provide code examples or commands for installation
+# lorem ispum
+
+## 3. Contributing <a name="contributing"></a>
+
+### How to Contribute <a name="how-to-contribute"></a>
