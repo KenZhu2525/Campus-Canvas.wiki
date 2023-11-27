@@ -25,7 +25,7 @@ lorem ispum
 
 lorem ispum
 
-```bash
+```bash```
 # lorem ispum
 
 ## 3. Contributing <a name="contributing"></a>
