@@ -2,37 +2,40 @@
 
 ## Table of Contents
 
-1. [Introduction](#introduction)
-2. [Getting Started](#getting-started)
-   - [Installation](#installation)
-   - [Usage](#usage)
+1. [What is Campus Canvas?](#Introduction)
+2. [What is Campus Canvas for?](#getting-started)
 3. [Contributing](#contributing)
+   - [Frontend](#frontend)
+   - [Backend](#backend)
    - [How to Contribute](#how-to-contribute)
    - [Code Style Guidelines](#code-style-guidelines)
 4. [Issues](#issues)
 5. [Roadmap](#roadmap)
 6. [License](#license)
 
-## 1. Introduction <a name="introduction"></a>
+## 1. What is Campus Canvas? <a name="Introduction"></a>
 
 lorem ispum
 
-## 2. Getting Started <a name="getting-started"></a>
+## 2. What is Campus Canvas for? <a name="getting-started"></a>
 
-lorem ispum
+Campus Canvas is designed for:
 
-### Installation <a name="installation"></a>
-
-lorem ispum
-
-```bash```
-
-lorem ispum
+* School Campuses that lack on campus entertainment.
+* A long term event for student to engage and potentially build new communities on campus.
+* 
 
 ## 3. Contributing <a name="contributing"></a>
 
 How to Contribute <a name="how-to-contribute"></a>
 
+Our project uses Thunkable to build the app's frontend
+
+### Frontend <a name="frontend"></a>
+1. Download the files from src/thunkableapp
+2. Use [thunkd](https://github.com/SupurCalvinHiggins/thunkd/tree/main) to push the files to a new/exising Thunkable project. For more detailed instruction on push/pull projects to and from thunkd, refer to the thunkd's repository
+
+### Backend <a name="backend"></a>
 1. Fork the repository.
 2. Create a new branch for your feature or bug fix.
 3. Make your changes and commit them.
@@ -40,7 +43,7 @@ How to Contribute <a name="how-to-contribute"></a>
 
 Code Style Guidelines <a name="code-style-guidelines"></a>
 
-We follow the [insert Coding Style Guide](link-to-style-guide).
+We follow the [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html).
 
 ## 4. Issues <a name="issues"></a>
 
@@ -51,7 +54,7 @@ To report an issue or request a feature, please follow these guidelines:
 4. Describe the issue or feature request in detail.
 5. Include relevant information, such as operating system, browser version, or project version.
 
-## 5. Verion History <a name="version-history"></a>
+## 5. Version History <a name="version-history"></a>
 
 ## 6. License <a name="license"></a>
 
