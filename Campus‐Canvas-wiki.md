@@ -17,7 +17,7 @@
 
 ## 1. What is Campus Canvas? <a name="Introduction"></a>
 
-### Full Stack Diagram <a name="full-stack-diagram"></a?
+### Full Stack Diagram <a name="full-stack-diagram"></a>
 
 123
 
