@@ -19,6 +19,8 @@
 
 ### Full Stack Diagram <a name="full-stack-diagram"></a?
 
+123
+
 ### Cloud Function <a name="cloud-function"></a>
 
 The cloud function handles representing the users location on the front end. Due to Thunkable's webviewer being the only way to incorporate zooming and scrolling, an HTML page was required. This was originally handled through just displaying the image on the firebase, but the user location wasn't displayed. Thats where the cloud function comes in. The cloud function takes in two variables, the users X and Y, downloads the image, finds the location on the grid where that is, places a hollow square on the coordinates, and then displays the final image in HTML. 
