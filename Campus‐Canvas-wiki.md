@@ -4,6 +4,9 @@
 
 1. [What is Campus Canvas?](#Introduction)
    - [Architecture of the app](#full-stack-diagram)
+   - [Confirm Pixel](#confirm-pixel)
+   - [Location Coordinates](#location-coordinates)
+   - [Lockout timer](#lockout-timer)
    - [Cloud Functions](#cloud-functions)
 2. [What is Campus Canvas for?](#what-is-campus-canvas-for)
 3. [Contributing](#contributing)
@@ -20,6 +23,22 @@
 ### Full Stack Diagram <a name="full-stack-diagram"></a>
 
 123
+
+### Confirm pixel <a name="confirm-pixel"></a>
+
+![](https://arsalan.s-ul.eu/6etHvefs)
+The confirm pixel button is what calls the cloud function to place pixels on the screen. Clicking this button makes several things run in the app. First, when clicked, we call the lock out timer to make sure that the user cannot place another pixel. This is to prevent spamming and limiting users placing pixels. We then communicate with the firebase to add a pixel queue. The queue works with a first in first out method. So if a user places a pixel then another places in the same location a second later, the later user's pixel will show up and overwrite the first. The queue takes in info of X,Y, hour, and time. The hour and time is for later features such as showing when the pixel was placed. Other features could be writing a message on the pixel as well. We then recall the web viewer which hosts the canvas. We need to reload it to ensure the user is able to see the recent changes to the canvas.
+
+### Location Coordinates <a name="location-coordinates></a>
+
+![](https://arsalan.s-ul.eu/gf0sXLut)
+Campus Canvas uses a unique algorithm to ensure accurate location that is not too expensive computational wise. In our original code, it involved checking your location every 5 seconds and would be very precise. This caused lots of unnecessary invocations as well as inaccurate location changes from the user. The new update simplified this process as well as prolonging the location updates. We decided to make the location numbers more simple as more precise numbers were redundant. The new algorithm would take an average of 5 locations that update every 30 seconds. If the average changed, the new location would be updated.
+Another thing we had to implement was showing the map in real time. Showing the app in real time proved to have many complications. It was possible however through Thunkable the results were not ideal and was scrapped. Instead we opt for a new strategy for reloading the canvas. Every time a user placed a new pixel, the canvas would reload to show the user the new changes they have made. It also changes when the user's location changes.
+
+### Lockout timer <a name="lockout-timer"></a>
+
+![](https://arsalan.s-ul.eu/m92sEIGj)
+For the lock out function we used a for loop for the countdown. The for loop can be adjusted to make the countdown shorter or longer. This function disables to the place pixel button. When it is disable, users cannot place a pixel. The place pixel button does not place a pixel. The confirm place pixel places one so we just needed to disable it. As the for loop updates, so does the text which shows the user the time left. It is stored locally, but with later additions, it will be stored on the cloud.
 
 ### Cloud Function <a name="cloud-function"></a>
 
