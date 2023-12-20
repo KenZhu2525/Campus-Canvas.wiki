@@ -22,7 +22,7 @@
 
 ### Full Stack Diagram <a name="full-stack-diagram"></a>
 
-[123](https://arsalan.s-ul.eu/FSe9tJg8)
+![](https://arsalan.s-ul.eu/FSe9tJg8)
 
 ### Confirm pixel <a name="confirm-pixel"></a>
 
