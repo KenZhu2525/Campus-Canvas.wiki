@@ -42,6 +42,7 @@ For the lock out function we used a for loop for the countdown. The for loop can
 
 ### Cloud Function <a name="cloud-function"></a>
 
+![](https://arsalan.s-ul.eu/LM8pC9zS)
 The cloud function handles representing the users location on the front end. Due to Thunkable's webviewer being the only way to incorporate zooming and scrolling, an HTML page was required. This was originally handled through just displaying the image on the firebase, but the user location wasn't displayed. Thats where the cloud function comes in. The cloud function takes in two variables, the users X and Y, downloads the image, finds the location on the grid where that is, places a hollow square on the coordinates, and then displays the final image in HTML. 
 
 For a more technical breakdown of how this works, the cloud function first takes in the X and Y through query string parameters. This does mean that you can take the cloud function and put and X and Y on there and a square will be drawn there. Although, for our sake, it didn't really matter. The cloud function then downloads the image locally through the firebase bucket. We then adjust the X and Y by the pixel size, given that one "canvas pixel" is represented as 5 pixels across and down, we multiply our X and Y by 5. This adjustment then finds our location perfectly. We follow this up with using the canvas draw function in JS, and load the image as an HTML page.
